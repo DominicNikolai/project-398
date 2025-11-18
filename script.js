@@ -1,10 +1,6 @@
-
-
 window.addEventListener("load",function() {
-
   let canv, ctx;
   let maxx, maxy;
-
   const coca = 40; // length of square side
   const rayon = coca / 2;
   const epTrait = 3; // line width

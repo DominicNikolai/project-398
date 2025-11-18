@@ -1,11 +1,10 @@
 window.addEventListener("load",function() {
   let canv, ctx;
   let maxx, maxy;
-  const coca = 40; // length of square side
+  const coca = 40; 
   const rayon = coca / 2;
-  const epTrait = 3; // line width
-  let nbx, nby; // nb de carrés horiz. / vert.
-
+  const epTrait = 3; 
+  let nbx, nby; 
   let coulFond;
   let coulTrait;
 
